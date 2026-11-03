@@ -1,5 +1,3 @@
-[Fluid Mechanical Dissection will go here once completed]
-
 ---
 layout: project
 title: Fluid Mechanical Dissection
@@ -9,3 +7,4 @@ image: /assets/images/actuator mechanism.png
 ---
 
 # Fluid-Mechanical Dissection
+
