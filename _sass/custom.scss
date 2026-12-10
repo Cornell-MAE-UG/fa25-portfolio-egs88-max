@@ -199,17 +199,3 @@ footer {
   color: #3a3f58; 
   transform: translateX(-4px);
 }
-
-
-
-
-// Keep project report figures contained and readable on desktop and mobile.
-.project-figure {
-  display: block;
-  max-width: 85%;
-  max-height: 360px;
-  width: auto;
-  height: auto;
-  object-fit: contain;
-  margin: 1.25rem auto 1.75rem;
-}

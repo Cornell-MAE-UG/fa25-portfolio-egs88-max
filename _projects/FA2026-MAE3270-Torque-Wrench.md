@@ -12,7 +12,7 @@ For the MAE 3270 design project, I worked with **Flavia Capet** to design a non-
 
 Our final design uses an annealed Ti-6Al-4V handle with a flared, tapered profile. It deflects 1.207 in in FEM and meets each required safety factor.
 
-![CAD model of the final torque wrench]({{ "/assets/images/torque-wrench-final-cad.png" | relative_url }})
+<img class="project-figure" src="{{ "/assets/images/torque-wrench-final-cad.png" | relative_url }}" alt="CAD model of the final torque wrench" style="display:block;max-width:85%;max-height:360px;width:auto;height:auto;object-fit:contain;margin:1.25rem auto 1.75rem;" />
 {:.project-figure}
 
 ## 5.1 Baseline design — M42 steel
@@ -61,7 +61,7 @@ The final model has a 1.00 in diameter head and a constant-thickness handle whos
 
 The width profile is h(x) = 2[0.19 − 0.00625x + 0.31e^(−x²)], where x is in inches from the drive center.
 
-![Dimensioned drawing of the torque wrench]({{ "/assets/images/torque-wrench-dimensioned-drawing.png" | relative_url }})
+<img class="project-figure" src="{{ "/assets/images/torque-wrench-dimensioned-drawing.png" | relative_url }}" alt="Dimensioned drawing of the torque wrench" style="display:block;max-width:85%;max-height:360px;width:auto;height:auto;object-fit:contain;margin:1.25rem auto 1.75rem;" />
 {:.project-figure}
 
 **2. Material and mechanical properties.**  
@@ -78,22 +78,22 @@ The material is annealed Ti-6Al-4V. The values below use the conservative end of
 
 The fatigue strength is taken at 10⁷ cycles, more cycles than the required 10⁵, making it a conservative value for this design check.
 
-![Granta material screening chart]({{ "/assets/images/torque-wrench-material-screening.png" | relative_url }})
+<img class="project-figure" src="{{ "/assets/images/torque-wrench-material-screening.png" | relative_url }}" alt="Granta material screening chart" style="display:block;max-width:85%;max-height:360px;width:auto;height:auto;object-fit:contain;margin:1.25rem auto 1.75rem;" />
 {:.project-figure}
 
 **3. FEM loads and boundary conditions.**  
 We ran a static structural analysis in ANSYS Mechanical 2026 R1. A 37.5 lbf force acts in +Y on the end face 16 in from the drive center, producing T = 600 in-lbf. The fixed support constrains the upper 0.40 in of the four drive faces; the lower 0.10 in remains free, following the assignment setup.
 
-![ANSYS load and boundary conditions: fixed support at the drive and applied end force]({{ "/assets/images/torque-wrench-loads-boundary-conditions.png" | relative_url }})
+<img class="project-figure" src="{{ "/assets/images/torque-wrench-loads-boundary-conditions.png" | relative_url }}" alt="ANSYS load and boundary conditions: fixed support at the drive and applied end force" style="display:block;max-width:85%;max-height:360px;width:auto;height:auto;object-fit:contain;margin:1.25rem auto 1.75rem;" />
 {:.project-figure}
 
 **4. Maximum normal-stress contour from FEM.**  
 The full-model contour shows tensile and compressive peaks of +42.5 and −46.8 ksi at the edge of the constrained region on the drive. These are local support-edge peaks. On the handle side faces, away from the drive, the tensile and compressive peaks are +27.65 and −27.79 ksi at about x = 3 in. The handle stress closely matches the hand calculation.
 
-![Full-model ANSYS normal-stress contour, including the drive support edge]({{ "/assets/images/torque-wrench-full-model-normal-stress.png" | relative_url }})
+<img class="project-figure" src="{{ "/assets/images/torque-wrench-full-model-normal-stress.png" | relative_url }}" alt="Full-model ANSYS normal-stress contour, including the drive support edge" style="display:block;max-width:85%;max-height:360px;width:auto;height:auto;object-fit:contain;margin:1.25rem auto 1.75rem;" />
 {:.project-figure}
 
-![ANSYS normal stress on the handle side faces]({{ "/assets/images/torque-wrench-handle-stress.png" | relative_url }})
+<img class="project-figure" src="{{ "/assets/images/torque-wrench-handle-stress.png" | relative_url }}" alt="ANSYS normal stress on the handle side faces" style="display:block;max-width:85%;max-height:360px;width:auto;height:auto;object-fit:contain;margin:1.25rem auto 1.75rem;" />
 {:.project-figure}
 
 **5. Final FEM results and comparison with hand calculations.**
@@ -107,7 +107,7 @@ The full-model contour shows tensile and compressive peaks of +42.5 and −46.8 
 
 The FEM deflection is 6.8% above the hand result because the partially supported drive and head flex and rotate; the beam calculation assumes a rigid root. The handle stresses agree within 0.5%. The required safety factors, evaluated using the 27.8 ksi peak handle stress, are Xₒ = 114/27.8 = 4.1 for yield, Xₖ = 6.9 for crack growth, and Xₛ = 47.4/27.8 = 1.71 for fatigue. Each exceeds its target.
 
-![ANSYS load-point deflection: 1.207 in at 600 in-lbf]({{ "/assets/images/torque-wrench-deflection.png" | relative_url }})
+<img class="project-figure" src="{{ "/assets/images/torque-wrench-deflection.png" | relative_url }}" alt="ANSYS load-point deflection: 1.207 in at 600 in-lbf" style="display:block;max-width:85%;max-height:360px;width:auto;height:auto;object-fit:contain;margin:1.25rem auto 1.75rem;" />
 {:.project-figure}
 
 **6. Weight, cost, and environmental factors.**
